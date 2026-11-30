@@ -1,0 +1,77 @@
+body{font-family:centaur;
+background-image:url(IMG-20261031-WA0026.jpg);
+background-size:50%;
+background-color:#e9ecf;
+}
+header{background-color:#6c757d;
+color:white;
+text-align:center;
+font-size:20px;}
+nav{left:0,;
+top:0;
+width:200px;
+height:100%;
+position:fixed;
+float:left;}
+nav a{display:block;
+	color:white;
+	text-decoration:none;
+	font-size:25px;
+	padding:10px;
+	text-align:center;
+	
+}
+nav a:hover{color:skyblue;}
+nav a img{
+	width:160px;
+	height:300px;
+}
+nav main{margin-left:200px;
+font-size:20px;
+padding:20px;
+}
+footer{
+	background-color:#6c757d;
+	color:white;
+	text-align:center;
+	padding:5px
+}
+img{
+	width:47%;
+	height:450px;
+	border-radius:50px;
+}
+.bien{
+	width:33%;
+	height:450px;
+	border-radius:50px}
+	table,tr,th,td{
+		border:solid 1px blue;
+		border-collapse:collapse;
+	}
+	table{
+		width:80%;
+		height:150px;
+		text-align:center;
+	}
+	form{
+		background-color:ligth gray;
+		margin:auto;
+		max-width:600px;
+		text-align:center;
+	}
+	label{
+		font-family:calisto mt;
+		font-size:25px;
+		color:blue
+	}
+	imput, textarea,select{width:100px
+	padding:10px;
+	}
+	button{
+		background-color:green;
+		width:100%
+	}
+	button:hover{
+		background-color:#1e7e34;
+	}
